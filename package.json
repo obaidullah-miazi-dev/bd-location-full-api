@@ -1,0 +1,26 @@
+{
+  "name": "bd-location-api",
+  "version": "1.0.0",
+  "description": "A comprehensive REST API for Bangladesh administrative locations — divisions, districts, upazilas, unions, postcodes, and Dhaka city areas.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "keywords": [
+    "bangladesh",
+    "location",
+    "api",
+    "divisions",
+    "districts",
+    "upazilas",
+    "unions",
+    "postcodes"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
