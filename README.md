@@ -169,7 +169,7 @@ GET /api/districts/1/upazilas
 
 ### Upazilas
 
-Bangladesh has **495 upazilas** (sub-districts).
+Bangladesh has **512 upazilas / thanas** (sub-districts).
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
@@ -346,7 +346,7 @@ GET /api/search?q=gulshan
 Bangladesh
 ├── Division (বিভাগ) — 8 divisions
 │   ├── District (জেলা) — 64 districts
-│   │   ├── Upazila (উপজেলা) — 495+ upazilas
+│   │   ├── Upazila (উপজেলা) — 512 upazilas/thanas
 │   │   │   └── Union (ইউনিয়ন) — 4,500+ unions
 │   │   └── Post Office / Postcode
 │   └── City Corporation (সিটি কর্পোরেশন)
@@ -453,7 +453,7 @@ All location data is sourced from the **Government of Bangladesh** administrativ
 |------|---------|
 | `bd-divisions.json` | 8 divisions with lat/long |
 | `bd-districts.json` | 64 districts with parent `division_id` and lat/long |
-| `bd-upazilas.json` | 495+ upazilas with parent `district_id` |
+| `bd-upazilas.json` | 512 upazilas/thanas with parent `district_id` |
 | `bd-unions.json` | 4,500+ unions grouped by district → upazila |
 | `bd-postcodes.json` | Post offices and postcodes with division/district references |
 | `dhaka-city.json` | Dhaka North & South City Corporation area names |

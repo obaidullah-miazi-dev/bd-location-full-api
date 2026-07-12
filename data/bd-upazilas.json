@@ -2963,6 +2963,108 @@
       "district_id": "7",
       "name": "Dasar",
       "bn_name": "দশর"
+    },
+    {
+      "id": "496",
+      "district_id": "43",
+      "name": "Karnaphuli",
+      "bn_name": "কর্ণফুলী"
+    },
+    {
+      "id": "497",
+      "district_id": "43",
+      "name": "Khulshi",
+      "bn_name": "খুলশী"
+    },
+    {
+      "id": "498",
+      "district_id": "43",
+      "name": "Panchlaish",
+      "bn_name": "পাঁচলাইশ"
+    },
+    {
+      "id": "499",
+      "district_id": "43",
+      "name": "Double Mooring",
+      "bn_name": "ডবলমুরিং"
+    },
+    {
+      "id": "500",
+      "district_id": "43",
+      "name": "Halishahar",
+      "bn_name": "হালিশহর"
+    },
+    {
+      "id": "501",
+      "district_id": "43",
+      "name": "Chandgaon",
+      "bn_name": "চান্দগাঁও"
+    },
+    {
+      "id": "502",
+      "district_id": "43",
+      "name": "Pahartali",
+      "bn_name": "পাহাড়তলী"
+    },
+    {
+      "id": "503",
+      "district_id": "43",
+      "name": "Kotwali",
+      "bn_name": "কোতোয়ালী"
+    },
+    {
+      "id": "504",
+      "district_id": "43",
+      "name": "Patenga",
+      "bn_name": "পতেঙ্গা"
+    },
+    {
+      "id": "505",
+      "district_id": "43",
+      "name": "Bayazid Bostami",
+      "bn_name": "বায়েজিদ বোস্তামী"
+    },
+    {
+      "id": "506",
+      "district_id": "43",
+      "name": "Bakalia",
+      "bn_name": "বাকলিয়া"
+    },
+    {
+      "id": "507",
+      "district_id": "43",
+      "name": "Akbar Shah",
+      "bn_name": "আকবর শাহ"
+    },
+    {
+      "id": "508",
+      "district_id": "43",
+      "name": "Sadarghat",
+      "bn_name": "সদরঘাট"
+    },
+    {
+      "id": "509",
+      "district_id": "43",
+      "name": "EPZ",
+      "bn_name": "ইপিজেড"
+    },
+    {
+      "id": "510",
+      "district_id": "43",
+      "name": "Bandar",
+      "bn_name": "বন্দর"
+    },
+    {
+      "id": "511",
+      "district_id": "43",
+      "name": "Chawkbazar",
+      "bn_name": "চকবাজার"
+    },
+    {
+      "id": "512",
+      "district_id": "43",
+      "name": "Chittagong Sadar",
+      "bn_name": "চট্টগ্রাম সদর"
     }
   ]
 }
